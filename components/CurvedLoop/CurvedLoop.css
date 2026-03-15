@@ -1,0 +1,32 @@
+
+.curved-loop-jacket {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  z-index: 20;
+  padding: 2rem 0;
+  background: transparent;
+}
+
+.curved-loop-svg {
+  user-select: none;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 3rem;
+  fill: currentColor;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (min-width: 768px) {
+  .curved-loop-svg {
+    font-size: 4.5rem;
+  }
+}
